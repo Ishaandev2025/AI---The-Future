@@ -1,0 +1,68 @@
+<!-- AI Assistant Floating Widget -->
+<div id="aiWidget" class="ai-widget">
+    <!-- Widget Toggle Button -->
+    <div class="ai-widget-toggle" id="aiWidgetToggle">
+        <i class="fas fa-robot"></i>
+        <span class="ai-widget-badge">AI</span>
+    </div>
+
+    <!-- Chat Container -->
+    <div class="ai-widget-container" id="aiWidgetContainer">
+        <!-- Chat Header -->
+        <div class="ai-widget-header">
+            <div class="ai-widget-avatar">
+                <i class="fas fa-robot"></i>
+            </div>
+            <div class="ai-widget-info">
+                <h4>AI Assistant</h4>
+                <span class="ai-widget-status">Online</span>
+            </div>
+            <div class="ai-widget-controls">
+                <button class="ai-widget-btn" id="aiWidgetMinimize" title="Minimize">
+                    <i class="fas fa-minus"></i>
+                </button>
+                <button class="ai-widget-btn" id="aiWidgetClose" title="Close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="ai-widget-messages" id="aiWidgetMessages">
+            <div class="ai-widget-message ai-message">
+                <div class="ai-widget-avatar-small">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="ai-widget-message-content">
+                    <div class="ai-widget-message-text">
+                        Hi! I'm your AI assistant. Ask me anything about AI, machine learning, or our services!
+                    </div>
+                    <div class="ai-widget-message-time">Just now</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="ai-widget-quick-actions">
+            <button class="ai-widget-quick-btn" data-question="What services do you offer?">
+                Services
+            </button>
+            <button class="ai-widget-quick-btn" data-question="How can AI help my business?">
+                Business AI
+            </button>
+            <button class="ai-widget-quick-btn" data-question="What is machine learning?">
+                ML Basics
+            </button>
+        </div>
+
+        <!-- Chat Input -->
+        <div class="ai-widget-input-container">
+            <div class="ai-widget-input-wrapper">
+                <input type="text" id="aiWidgetInput" placeholder="Ask me anything..." autocomplete="off">
+                <button id="aiWidgetSend" class="ai-widget-send-btn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
